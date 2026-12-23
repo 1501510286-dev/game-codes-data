@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>金铲铲之战 S19 手游阵容码合集（棱彩音乐盛典）</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0f1117;color:#e8eaf0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.55}
+.wrap{max-width:820px;margin:0 auto;padding:14px 12px 60px}
+header{padding:18px 14px;border-radius:14px;background:linear-gradient(135deg,#1e2538,#141824);border:1px solid #2b3550;margin-bottom:12px}
+h1{font-size:20px;margin:0 0 6px;color:#fff}
+.sub{font-size:12.5px;color:#9aa6c0}
+.banner{margin-top:10px;padding:8px 10px;border-radius:8px;background:rgba(46,204,113,.12);border:1px solid rgba(46,204,113,.35);color:#6ef0a5;font-size:12.5px}
+.toolbar{position:sticky;top:0;z-index:9;background:rgba(15,17,23,.96);backdrop-filter:blur(6px);padding:10px 0 8px;border-bottom:1px solid #232b3e}
+input[type=search]{width:100%;padding:11px 13px;border-radius:10px;border:1px solid #323d59;background:#171c28;color:#fff;font-size:15px;outline:none}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;white-space:nowrap}
+.tab{padding:6px 11px;border-radius:20px;background:#1a2130;border:1px solid #2c3650;color:#bcc6dc;font-size:12.5px;cursor:pointer;flex:none}
+.tab.on{background:#2d6bff;border-color:#2d6bff;color:#fff;font-weight:600}
+.card{background:#171c28;border:1px solid #283248;border-radius:12px;padding:13px;margin-top:10px}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.title{font-weight:700;font-size:15.5px;color:#fff}
+.badges{display:flex;gap:5px;flex-wrap:wrap}
+.b{font-size:11px;padding:2px 7px;border-radius:6px;background:#232c42;color:#a9b8db}
+.b.hot{background:rgba(255,107,53,.16);color:#ff9b6a}
+.b.new{background:rgba(46,204,113,.14);color:#6ef0a5}
+.codewrap{display:flex;align-items:center;gap:8px;margin-top:9px;background:#0e131d;border:1px solid #2b3752;border-radius:9px;padding:9px 10px}
+.code{flex:1;font-family:Consolas,Menlo,monospace;font-size:13px;color:#ffd166;word-break:break-all;user-select:all}
+.copybtn{flex:none;padding:7px 12px;border-radius:8px;border:none;background:#2d6bff;color:#fff;font-size:12.5px;font-weight:600;cursor:pointer}
+.copybtn:active{transform:scale(.96)}
+.meta{margin-top:8px;font-size:12.5px;color:#aab4cc}
+.tips{margin-top:6px;font-size:12px;color:#8f9bb7}
+.daily{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:8px;margin-top:10px}
+.dcell{background:#121826;border:1px solid #293654;border-radius:10px;padding:9px;text-align:center}
+.dcell .loc{font-size:12px;color:#a9b8db}.dcell .pw{font-size:19px;font-weight:800;color:#ffd166;letter-spacing:1px}
+details{margin-top:12px;background:#171c28;border:1px solid #283248;border-radius:12px;padding:12px}
+summary{cursor:pointer;font-weight:600;color:#c9d4ee}
+details table{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:8px}
+details td{padding:5px 4px;border-top:1px solid #222b40;color:#aab4cc;vertical-align:top}
+.empty{color:#7c88a6;text-align:center;padding:28px 0;font-size:14px}
+footer{margin-top:24px;font-size:11.5px;color:#76829c;line-height:1.7}
+a{color:#6da3ff}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>♟️ 金铲铲之战 S19 手游原生阵容码</h1>
+  <div class="sub">棱彩音乐盛典 · 24 套手游原生导入码（非云顶 PC 码，带创建时间戳校验）· 整理时间 2026-12-23 21:28</div>
+  <div class="banner">✅ 全部为手游【阵容码】格式，已用创建时间（12月3日 S19 上线后）过滤剔除旧赛季残留码 · 不适用随时无理由退款</div></header>
+<div class="toolbar">
+    <input type="search" id="kw" placeholder="搜索阵容名 / 主C（如 阿狸、铁男、亚索、金克斯、九五…）">
+    <div class="tabs">
+      <div class="tab on" onclick="setTab('all',this)">全部 (24)</div>
+      <div class="tab" onclick="setTab('operate',this)">运营上分</div>
+      <div class="tab" onclick="setTab('dugou',this)">赌狗阵容</div>
+    </div>
+    <div style="font-size:11.5px;color:#8b97b5;margin-top:4px">当前显示 <span id="cnt"></span> · 使用方法：复制整行（含【阵容码】与 # 号）→ 游戏内阵容页粘贴导入</div>
+  </div>
+<main id="list"></main>
+
+<footer>说明：阵容码来源于公开玩家攻略站（大鱼/偷分王专栏）整理汇编；金铲铲客户端导入时请以游戏内解析结果为准，如个别阵容因热补丁下架或导入失败，可联系卖家无理由退款。</footer>
+</div>
+<script>
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+const CARDS = [{"idx":0,"name":"爵士天使","tier":"S19","styleTag":"","tsDate":"2026-12-13","artDate":"2026-12-19","copyText":"【阵容码】#爵士天使#MjE5OTY5MDM5MDAxMzM4NDQxNzk3MTMyMDE3MjUw","tips":[],"groups":["operate"]},{"idx":1,"name":"德莱文卡莎","tier":"S19","styleTag":"","tsDate":"2026-12-13","artDate":"2026-12-19","copyText":"【阵容码】#德莱文卡莎#MjE5OTY5MDM5MDAxMzM0NDQxNzk3MTUyNzM2NjEz","tips":[],"groups":["operate"]},{"idx":2,"name":"真伤亚索","tier":"S19","styleTag":"","tsDate":"2026-12-06","artDate":"2026-12-19","copyText":"【阵容码】#真伤亚索#MjE5OTY5MDM5MDAxMzM4NDQxNzk2NTQ1MTc2MjE4","tips":[],"groups":["operate"]},{"idx":3,"name":"无限叠血万血可酷伯","tier":"S19","styleTag":"","tsDate":"2026-12-06","artDate":"2026-12-19","copyText":"【阵容码】#无限叠血万血可酷伯#MjE5OTc5MzM4MjY5MzI1MjExNzk2NTQ0NTQ3Njg0","tips":[],"groups":["operate"]},{"idx":4,"name":"真伤赛娜","tier":"S19","styleTag":"","tsDate":"2026-12-05","artDate":"2026-12-19","copyText":"【阵容码】#真伤赛娜#MjE5OTY5MDM5MDAxMzM4NDQxNzk2NDU0NTI4ODg2","tips":[],"groups":["operate"]},{"idx":5,"name":"琴女合奏十五星","tier":"S19","styleTag":"","tsDate":"2026-12-03","artDate":"2026-12-19","copyText":"【阵容码】#琴女合奏十五星#MjIwMDU2MzA3OTUxNzM5NjcxNzk2MjcyMzczNzc3","tips":[],"groups":["operate"]},{"idx":6,"name":"高人口合奏九五","tier":"S19","styleTag":"","tsDate":"2026-12-03","artDate":"2026-12-19","copyText":"【阵容码】#高人口合奏九五#MjE5OTY5MDM5MDAxMzM4NDQxNzk2MjgyNzQ3MjQ3","tips":[],"groups":["operate"]},{"idx":7,"name":"赌奇亚娜","tier":"S19","styleTag":"","tsDate":"2026-12-15","artDate":"2026-12-19","copyText":"【阵容码】#赌奇亚娜#MjE5OTY5MDM5MDAxMzM4NDQxNzk3MzMxNjEyODkx","tips":[],"groups":["operate"]},{"idx":8,"name":"五杀铁男","tier":"S19","styleTag":"","tsDate":"2026-12-14","artDate":"2026-12-19","copyText":"【阵容码】#五杀铁男#MjE5OTY5MDM5MDAxMzM4NDQxNzk3MjE5MDk2NjE4","tips":[],"groups":["operate"]},{"idx":9,"name":"史密奇猫咪阿狸","tier":"S19","styleTag":"","tsDate":"2026-12-18","artDate":"2026-12-19","copyText":"【阵容码】#史密奇猫咪阿狸#MjE5OTY5MDM5MDAxMzM4NDQxNzk3NTYxOTA4MTA1","tips":[],"groups":["operate"]},{"idx":10,"name":"护卫狗头","tier":"S19","styleTag":"","tsDate":"2026-12-18","artDate":"2026-12-19","copyText":"【阵容码】#护卫狗头#MTEwMDE3OTIzOTgzMDM4NTkxNzk3NTc4MTQyNTU5","tips":[],"groups":["operate"]},{"idx":11,"name":"兄弟双c","tier":"S19","styleTag":"","tsDate":"2026-12-19","artDate":"2026-12-19","copyText":"【阵容码】#兄弟双c#MjE5OTY5MDM5MDAxMzM4NDQxNzk3NjYzNzg5NDI5","tips":[],"groups":["operate"]},{"idx":12,"name":"合奏琴女","tier":"T0","styleTag":"运营","tsDate":"2026-12-07","artDate":"2026-12-10","copyText":"【阵容码】#合奏琴女#MjIwMDAyMDM1ODMyNDMzNzAxNzk2NjIyODA5ODk1","tips":["开局条件：开局三合奏和大经济海克斯再玩（刚需上10）","海克斯推荐：全经济海克斯"],"groups":["operate"]},{"idx":13,"name":"无情连打铁男","tier":"T0","styleTag":"运营","tsDate":"2026-12-10","artDate":"2026-12-10","copyText":"【阵容码】#无情连打铁男#MjE5OTkxMDI4MjQxNzU4OTUxNzk2ODg2NDI4MjU5","tips":["开局条件：开局有羊刀能过度再玩","海克斯推荐：一波带走俩，便携锻炉，8级D干的传说，反曲之弓，神力天铸，珍藏财宝，大买特买","神器推荐：铁男：火炮，护臂"],"groups":["operate"]},{"idx":14,"name":"无限狐火阿狸","tier":"T0","styleTag":"运营","tsDate":"2026-12-09","artDate":"2026-12-10","copyText":"【阵容码】#无限狐火阿狸#MjIwMDAyMDM1ODMyNDMzNzAxNzk2Nzk3MjExMDY1","tips":["开局条件：开局法装合适能过渡再玩","海克斯推荐：耐心学习，8级D干的传说，法杖溢流，单身板甲，大买特买，杖之工匠，男爵幻域","神器推荐：阿狸：魔韵，永恒契约"],"groups":["operate"]},{"idx":15,"name":"爵士金克斯","tier":"T0","styleTag":"运营","tsDate":"2026-12-03","artDate":"2026-12-10","copyText":"【阵容码】#爵士金克斯#MjIwMDAyMDM1ODMyNDMzNzAxNzk2Mjc3MDAxMzc3","tips":["开局条件：开局装备合适或者想玩九五玩不了都可以变阵此阵容。非常稳定的84","海克斯推荐：8级D干的传说，资本得力1，耐心学习，男爵幻域，","神器推荐：金克斯：收集者，鱼骨头，投机者 猫咪：魔韵，黎明核心"],"groups":["operate"]},{"idx":16,"name":"爵士拼多多阿狸","tier":"T0","styleTag":"运营","tsDate":"2026-12-03","artDate":"2026-12-10","copyText":"【阵容码】#爵士拼多多阿狸#MjIwMDAyMDM1ODMyNDMzNzAxNzk2Mjc4ODM5NTkz","tips":["开局条件：开局法装多且能用法装过渡就能玩","海克斯推荐：DD街区，耐心学习，资本利得1，大棒溢流，利落保镖，男爵幻域，大买特买","神器推荐：阿狸：魔韵，永恒契约"],"groups":["operate"]},{"idx":17,"name":"无限毒素烈娜塔","tier":"T0","styleTag":"赌狗","tsDate":"2026-12-07","artDate":"2026-12-10","copyText":"【阵容码】#无限毒素烈娜塔#MTA5OTczOTUyODk5ODA2MDcxNzk2NjU5OTI1MTcy","tips":["开局条件：开局法装多海克斯合适再玩","海克斯推荐：团队建设，英勇独代，更要命的帽子，DD街区，炽天使，棱彩门票，杖之工匠，飞升，双重赢家","神器推荐：烈娜塔：枯萎宝珠 萨勒芬妮：枯萎宝珠，魔韵"],"groups":["dugou"]},{"idx":18,"name":"天才蚂蚱","tier":"T0","styleTag":"赌狗","tsDate":"2026-12-03","artDate":"2026-12-10","copyText":"【阵容码】#天才蚂蚱#MTA5OTczOTUyODk5ODA2MDcxNzk2MzE3NDA5ODUy","tips":["开局条件：开局有蚂蚱或者法装较多能过渡","海克斯推荐：更要命的帽子，男爵幻域，玻璃大炮，法杖溢流，团队建设，英勇福袋，棱彩门票，双城赢家","神器推荐：蚂蚱：黎明核心，枯萎宝珠，永恒契约"],"groups":["dugou"]},{"idx":19,"name":"无限金币德莱文","tier":"T0","styleTag":"赌狗","tsDate":"2026-12-04","artDate":"2026-12-10","copyText":"【阵容码】#无限金币德莱文#MjE5OTkxMDI4MjQxNzU4OTUxNzk2NDA0MzI4Mjk5","tips":["开局条件：开局有德莱文最优。没有的话物理装备合适再玩","海克斯推荐：更要命的战刃，团队建设，英勇福袋，金鳞金翠，大剑溢流，三幻神，玻璃大炮","神器推荐：德莱文：收集者，魔韵，投机者"],"groups":["dugou"]},{"idx":20,"name":"高能流浪炸弹人","tier":"T0","styleTag":"赌狗","tsDate":"2026-12-03","artDate":"2026-12-10","copyText":"【阵容码】#高能流浪炸弹人#MjIwMDAyMDM1ODMyNDMzNzAxNzk2MjY3MTY2ODYz","tips":["开局条件：二星炸弹人开局或者装备羊刀","海克斯推荐：DD街区，棱彩门票，宝宝学院，不侦察不变阵，刷新EZE，英勇福袋","神器推荐：炸弹人：电刃，烁刃，投机者"],"groups":["dugou"]},{"idx":21,"name":"真伤赛娜·加强版","tier":"T0","styleTag":"赌狗","tsDate":"2026-12-05","artDate":"2026-12-10","copyText":"【阵容码】#真伤赛娜#MjIwMDAyMDM1ODMyNDMzNzAxNzk2NDQ4MjU3Nzk0","tips":["开局条件：开局3真实伤害再冲","海克斯推荐：团队建设，英勇福袋，存心失利，化痛苦为激情，大剑溢流，资本利得","神器推荐：赛娜：收集者，魔韵"],"groups":["dugou"]},{"idx":22,"name":"5.0摇头艾希","tier":"T0","styleTag":"赌狗","tsDate":"2026-12-06","artDate":"2026-12-10","copyText":"【阵容码】#5.0摇头艾希#MjE5OTkxMDI4MjQxNzU4OTUxNzk2NTY5NjYzNTM1","tips":["开局条件：推荐开局有羊刀或者装备合适再玩。目前冷门吃分能力强，吃鸡缺少上限。","海克斯推荐：一波带走俩，更要命的战刃，团队建设，英勇福袋，金鳞金翠，玻璃大炮，悬枪济世","神器推荐：艾希：烁刃，投机者，收集者"],"groups":["dugou"]},{"idx":23,"name":"KDA妮蔻","tier":"T0","styleTag":"赌狗","tsDate":"2026-12-03","artDate":"2026-12-10","copyText":"【阵容码】#KDA妮蔻#MjIwMDAyMDM1ODMyNDMzNzAxNzk2Mjc4MDI2Njcz","tips":["开局条件：开局妮蔻多装备合适就能玩","海克斯推荐：DD街区，纵深，棱彩巡演KDA，棱彩门票，大棒溢流，厨神阿福","神器推荐：妮蔻：黎明核心，巫妖之祸，永恒契约"],"groups":["dugou"]}];
+const RENDER = (c, i) => {
+  return '<div class="card"><div class="card-top"><div class="title">' + esc(c.name) + '</div><div class="badges">' +
+    (c.tier ? '<span class="b hot">' + esc(c.tier) + '</span>' : '') +
+    (c.styleTag ? '<span class="b">' + esc(c.styleTag) + '</span>' : '') +
+    (c.artDate ? '<span class="b">攻略 ' + esc(String(c.artDate).slice(5)) + '</span>' : '') +
+    '</div></div>' +
+    '<div class="codewrap"><div class="code">' + esc(c.copyText) + '</div><button class="copybtn" onclick="copyCode(' + i + ',this)">一键复制</button></div>' +
+    (c.tips && c.tips.length ? '<div class="meta">' + c.tips.map(esc).join('<br>') + '</div>' : '<div class="tips">提示：阵容码请在金铲铲之战手游「阵容」→「阵容收藏/导入」粘贴使用（S19 手游原生码）</div>') +
+    '</div>';
+};
+let curTab = 'all', kw = '';
+function copyCode(idx, btn) {
+  const text = CARDS[idx].copyText;
+  const done = () => { const old = btn.textContent; btn.textContent = '已复制 ✓'; btn.style.background = '#16a34a'; setTimeout(() => { btn.textContent = old; btn.style.background = ''; }, 1400); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+  } else fallbackCopy(text, done);
+}
+function fallbackCopy(text, cb) {
+  const ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.focus(); ta.select();
+  try { document.execCommand('copy'); cb(); } catch (e) { alert('请长按代码手动复制'); }
+  document.body.removeChild(ta);
+}
+function render() {
+  const main = document.getElementById('list');
+  const out = [];
+  CARDS.forEach((c, i) => {
+    if (curTab !== 'all' && !(c.groups && c.groups.includes(curTab))) return;
+    if (kw) {
+      const hay = JSON.stringify(c).toLowerCase();
+      if (!kw.toLowerCase().split(/\s+/).every(k => hay.includes(k))) return;
+    }
+    out.push(RENDER(c, i));
+  });
+  main.innerHTML = out.length ? out.join('') : '<div class="empty">没有匹配结果，试试清空搜索词</div>';
+  const cnt = document.getElementById('cnt');
+  if (cnt) cnt.textContent = out.length + ' 条';
+}
+function setTab(t, el) {
+  curTab = t;
+  document.querySelectorAll('.tab').forEach(e => e.classList.remove('on'));
+  if (el) el.classList.add('on');
+  render();
+}
+document.addEventListener('input', e => { if (e.target && e.target.id === 'kw') { kw = e.target.value.trim(); render(); } });
+render();
+</script>
+</body>
+</html>
